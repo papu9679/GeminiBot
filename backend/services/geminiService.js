@@ -28,7 +28,7 @@ async function askQuestion(question) {
 	}
 
 	const response = await ai.models.generateContent({
-		model: 'gemini-3.5-flash',
+		model: process.env.GEMINI_MODEL,
 		contents: buildContents(question),
 	});
 
